@@ -2,6 +2,7 @@ from PyQt6.QtWidgets import (QApplication,
                              QMainWindow, QPushButton,
                              QLabel, QVBoxLayout, QWidget)
 
+
 class BaseWindow(QWidget):
     def __init__(self, _role):
         super().__init__()

@@ -43,7 +43,6 @@ class MainWindow(QMainWindow):
         t = self.pass_entry.text().strip()
         m.update(t.encode())
         user_input_password_hash = m.hexdigest()
-        print(user_input_password_hash)
 
         if user_password == user_input_password_hash:
             if self.baseWindow is None:
@@ -52,7 +51,6 @@ class MainWindow(QMainWindow):
             else:
                 self.baseWindow.close()
                 self.baseWindow = None
-
 
     def guest_login(self):
         if self.baseWindow is None:
